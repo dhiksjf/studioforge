@@ -1,0 +1,6 @@
+node_modules
+.next
+.env
+.shot*
+next-env.d.ts
+tsconfig.tsbuildinfo
